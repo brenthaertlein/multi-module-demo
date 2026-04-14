@@ -23,7 +23,7 @@
 
     <org.springframework.boot.version>2.1.1.RELEASE</org.springframework.boot.version>
     <fr.xebia.extras.selma.version>1.0</fr.xebia.extras.selma.version>
-    <org.postgresql.postgresql.version>42.2.5</org.postgresql.postgresql.version>
+    <org.postgresql.postgresql.version>42.3.9</org.postgresql.postgresql.version>
     <!--<org.projectlombok.lombok.version>1.18.2</org.projectlombok.lombok.version>-->
   </properties>
 
